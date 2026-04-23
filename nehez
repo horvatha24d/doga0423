@@ -20,7 +20,7 @@ for állat in állatok:
         legnehezebb_faj = állat.fajnév
 
 fajl = open("legnehezebb.txt", "w", encoding="utf-8")
-fajl.write(f"A(z){legnehezebb_faj}, a legnehezebb.   ")
+fajl.write(f"A(z) {legnehezebb_faj} a legnehezebb.   ")
 
 
     
