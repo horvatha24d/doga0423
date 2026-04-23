@@ -1,0 +1,27 @@
+class Állatfaj:
+    def __init__(self, fajnév, tömeg):
+        self.fajnév = fajnév
+        self.tömeg = tömeg
+
+állatok=[]
+for i in range(3):
+    fajnév = input("Add meg egy állatfaj nevét: ")
+    tömeg = int(input("Hány kilogramm a tömege egy példánynak: "))
+    állat = Állatfaj(fajnév, tömeg)
+    állatok.append(állat)
+for állat in állatok:
+    print(f"A(z) {állat.fajnév} tömege {állat.tömeg} kg.")
+
+legnehezebb = 0
+legnehezebb_faj = ""
+for állat in állatok:
+    if állat.tömeg > legnehezebb:
+        legnehezebb = állat.tömeg
+        legnehezebb_faj = állat.fajnév
+
+fajl = open("legnehezebb.txt", "w", encoding="utf-8")
+fajl.write(f"A(z){legnehezebb_faj}, a legnehezebb.   ")
+
+
+    
+
